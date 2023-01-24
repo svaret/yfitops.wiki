@@ -1,1 +1,0 @@
-TDD with Flask => https://github.com/mjhea0/flaskr-tdd
